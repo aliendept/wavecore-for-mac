@@ -1,0 +1,477 @@
+/* Wavecore for Mac. One stylesheet for all pages. */
+
+:root {
+  color-scheme: light dark;
+
+  --page: #ffffff;
+  --panel: #f5f5f6;
+  --text: #1d1d1f;
+  --quiet: #5c5c61;
+  --line: #dcdcdf;
+  /* The amber of the app, dark enough for text on white. */
+  --accent: #8f4f00;
+  --focus: #b86800;
+
+  --text-width: 42rem;
+  --edge: clamp(1rem, 4vw, 2.5rem);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #1e1e1f;
+    --panel: #29292b;
+    --text: #f2f2f3;
+    --quiet: #b0b0b5;
+    --line: #434346;
+    --accent: #f0a550;
+    --focus: #f0a550;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --quiet: var(--text);
+    --line: currentColor;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: 1.5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", sans-serif;
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.25;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  font-size: 1.375rem;
+  letter-spacing: -0.005em;
+}
+
+h3 {
+  font-size: 1.0625rem;
+}
+
+p,
+ul,
+ol,
+dl {
+  margin: 0.75rem 0 0;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+ol {
+  padding-left: 1.5rem;
+}
+
+code {
+  font: 0.9em/1.4 ui-monospace, Menlo, monospace;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.15em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+kbd {
+  padding: 0.05em 0.4em;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--panel);
+  font: inherit;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+/* Marks what belongs to Wavecore Pro. */
+.pro {
+  display: inline-block;
+  padding: 0 0.45em;
+  border: 1px solid currentColor;
+  border-radius: 5px;
+  color: var(--accent);
+  font-size: 0.8em;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Shown only when it has the focus. */
+.skip {
+  position: absolute;
+  left: var(--edge);
+  top: 0.75rem;
+  z-index: 1;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  background: var(--page);
+}
+
+.skip:not(:focus) {
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The bar at the top and the one at the bottom */
+
+.bar,
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 1rem var(--edge);
+}
+
+.bar ul,
+.foot ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bar li + li,
+.foot li + li {
+  margin-top: 0;
+}
+
+.bar a,
+.foot a {
+  display: inline-block;
+  padding: 0.35rem 0;
+}
+
+.home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-right: auto;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.bar .home {
+  display: inline-flex;
+}
+
+.home:hover {
+  text-decoration: underline;
+}
+
+.home img {
+  width: 28px;
+  height: 28px;
+}
+
+[aria-current="page"] {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 4rem;
+  border-top: 1px solid var(--line);
+  color: var(--quiet);
+  font-size: 0.9375rem;
+}
+
+.foot {
+  padding-block: 1.25rem 2rem;
+}
+
+.foot p {
+  margin: 0 auto 0 0;
+}
+
+/* Home */
+
+.intro {
+  max-width: var(--text-width);
+  margin: 0 auto;
+  padding: clamp(2rem, 7vw, 5rem) var(--edge) clamp(2.5rem, 6vw, 4rem);
+  text-align: center;
+}
+
+.intro img {
+  display: block;
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 1.5rem;
+  filter: drop-shadow(0 6px 14px rgb(0 0 0 / 0.22));
+}
+
+.intro p {
+  font-size: 1.1875rem;
+  text-wrap: pretty;
+}
+
+.intro .small {
+  color: var(--quiet);
+  font-size: 1rem;
+}
+
+.groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1rem;
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 var(--edge);
+}
+
+.group {
+  padding: 1.25rem 1.4rem 1.4rem;
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.group h2 {
+  font-size: 1.1875rem;
+}
+
+.group ul {
+  padding: 0;
+  list-style: none;
+}
+
+.group li + li {
+  margin-top: 0.6rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--line);
+}
+
+.after {
+  max-width: var(--text-width);
+  margin: 0 auto;
+  padding: 3rem var(--edge) 0;
+  text-align: center;
+}
+
+/* Help and privacy: the list of topics, and the text next to it */
+
+.page {
+  display: grid;
+  gap: 2rem 3rem;
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem) var(--edge) 0;
+}
+
+.page > * {
+  min-width: 0;
+}
+
+.lead {
+  max-width: var(--text-width);
+}
+
+.topics {
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  background: var(--panel);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.topics h2 {
+  font-size: 0.9375rem;
+}
+
+.topics ul {
+  margin-top: 0.4rem;
+  padding: 0;
+  list-style: none;
+  columns: 13rem;
+  column-gap: 1.5rem;
+}
+
+.topics li {
+  break-inside: avoid;
+}
+
+.topics li + li {
+  margin-top: 0;
+}
+
+.topics a {
+  display: block;
+  padding: 0.3rem 0;
+}
+
+.text {
+  max-width: var(--text-width);
+}
+
+.text > section + section {
+  margin-top: 2.75rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.text h3 {
+  margin-top: 1.75rem;
+}
+
+.text h3 + p,
+.text h3 + ul,
+.text h3 + ol {
+  margin-top: 0.35rem;
+}
+
+.contact {
+  margin-top: 1.25rem;
+  padding: 1.1rem 1.25rem 1.2rem;
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.contact p:first-of-type {
+  margin-top: 0.35rem;
+}
+
+.quiet {
+  color: var(--quiet);
+}
+
+/* What a service gets */
+
+.facts {
+  margin-top: 0.6rem;
+}
+
+.facts div {
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.facts div:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.facts dt {
+  color: var(--quiet);
+  font-size: 0.9375rem;
+}
+
+.facts dd {
+  margin: 0;
+}
+
+@media (min-width: 34rem) {
+  .facts div {
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    gap: 1rem;
+  }
+
+  .facts dt {
+    padding-top: 0.1rem;
+  }
+}
+
+@media (min-width: 60rem) {
+  .page {
+    grid-template-columns: 14rem minmax(0, var(--text-width));
+    align-items: start;
+  }
+
+  .lead {
+    grid-column: 2;
+  }
+
+  .topics {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    position: sticky;
+    top: 1.5rem;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+  }
+
+  .topics ul {
+    columns: auto;
+  }
+
+  .text {
+    grid-column: 2;
+  }
+}
+
+/* The page for addresses that do not exist */
+
+.missing {
+  max-width: var(--text-width);
+  margin: 0 auto;
+  padding: clamp(3rem, 12vw, 8rem) var(--edge);
+  text-align: center;
+}
+
+@media print {
+  .bar,
+  .topics,
+  .skip {
+    display: none;
+  }
+
+  .page {
+    display: block;
+  }
+}

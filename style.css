@@ -143,7 +143,6 @@ html:not(.deck) .down { display: none; }
 .moving .card:not(.now) .icon { --draw: 0; transition: --draw 0s 1.15s; }
 .moving .card.now .icon { transition-delay: calc(.7s + var(--n, 0) * .1s); }
 
-.pro { display: inline-block; padding: .22em .62em .2em; border-radius: 99px; background: rgb(34 49 58 / .1); color: var(--ink); font-size: .8125rem; font-weight: 600; line-height: 1.25; vertical-align: .1em; }
 
 .presets { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1.5rem; }
 button { padding: .55rem 1.05rem; border: 0; border-radius: 99px; background: rgb(255 255 255 / .42); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .75); color: inherit; font: 500 1rem/1.4 "Albert Sans", sans-serif; cursor: pointer; transition: background .3s, color .3s; }
@@ -272,4 +271,3 @@ code { font: .92em ui-monospace, Menlo, monospace; }
   .down { margin-top: .8rem; width: 2.8rem; height: 2.8rem; padding: .7rem; }
   .end .icon { width: 3.2rem; height: 3.2rem; margin-bottom: .6rem; }
 }
-.together { white-space: nowrap; }

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Help – Wavecore for Mac</title>
-  <meta name="description" content="Contact and answers for Wavecore for Mac: adding music, formats, sound, radio, servers, scrobbling, tags, organizing files, widgets and more.">
+  <meta name="description" content="Contact and answers for Wavecore for Mac: adding music, formats, sound, effects, tempo, radio, servers, scrobbling, tags, organizing files, widgets and more.">
   <link rel="canonical" href="https://aliendept.github.io/wavecore-mac/help/">
   <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="../images/favicon-192.png">
@@ -41,6 +41,7 @@
         <li><a href="#formats">Formats</a></li>
         <li><a href="#windows">Views and windows</a></li>
         <li><a href="#sound">Equalizer and headphones</a></li>
+        <li><a href="#effects">Effects and tempo</a></li>
         <li><a href="#output">Output</a></li>
         <li><a href="#radio">Radio</a></li>
         <li><a href="#servers">WebDAV servers</a></li>
@@ -128,11 +129,44 @@
         <h3>Why is my profile not used?</h3>
         <p>A profile belongs to one output device, so that your loudspeakers do not get the correction for your headphones. The page shows which device that is, and you can choose another one. The profile works in addition to the equalizer.</p>
 
+        <h3>Which plug-ins can I use?</h3>
+        <p>Audio Unit effects that are installed on your Mac, with Wavecore Pro. Newer ones (version 3) and those of macOS should work. Older ones that are marked “may not work” can fail to find their licence or their presets, because Wavecore runs in the sandbox of macOS. VST, instruments and MIDI plug-ins are not supported.</p>
+      </section>
+
+      <section aria-labelledby="effects">
+        <h2 id="effects">Effects and tempo</h2>
+
+        <h3>What are the effects good for?</h3>
+        <p>They are under Settings &gt; Sound &gt; Effects. Each has a switch and a slider, and all of them are free.</p>
+        <ul>
+          <li><strong>Night mode</strong> makes quiet passages louder and loud ones quieter, for listening at a low volume.</li>
+          <li><strong>Loudness at low volume</strong> gives quiet music back its bass and treble. It only knows the volume in Wavecore, so turn the music down there and not with the volume keys of the Mac.</li>
+          <li><strong>Bass</strong> raises low notes, for speakers that can play them. <strong>Deeper bass</strong> adds overtones, so that small speakers seem to play deeper.</li>
+          <li><strong>Clarity</strong> helps dull recordings, and <strong>softer highs</strong> takes the sharpness out of harsh ones.</li>
+          <li><strong>Warmth</strong> adds a slight saturation, as from a tape machine.</li>
+          <li><strong>Stereo width</strong> makes the stereo image narrower or wider.</li>
+          <li><strong>Balance</strong> makes one side quieter, if you hear the other one worse.</li>
+          <li><strong>Reverb, echo, chorus and flanger</strong> are for playing with the sound: a hall, repetitions, several instruments out of one, and a slow sweep through the music.</li>
+          <li><strong>Voice removal</strong> takes out what is in the middle of the recording, which is often the voice. It does not work with every recording.</li>
+        </ul>
+
+        <h3>How do I compare with and without the effects?</h3>
+        <p>Choose Playback &gt; Sound Effects &gt; All Effects On or Off, or use the switch “Sound effects” at the top of the page with the effects. It switches all of them off and on again, and your choice stays as it is. Equalizer, crossfeed, headphone profiles and plug-ins do not belong to it.</p>
+
         <h3>Voice removal makes a track almost silent. Why?</h3>
         <p>It takes out everything that is in the middle of a stereo recording. In a mono recording, that is everything except the bass.</p>
 
-        <h3>Which plug-ins can I use?</h3>
-        <p>Audio Unit effects that are installed on your Mac, with Wavecore Pro. Newer ones (version 3) and those of macOS should work. Older ones that are marked “may not work” can fail to find their licence or their presets, because Wavecore runs in the sandbox of macOS. VST, instruments and MIDI plug-ins are not supported.</p>
+        <h3>How do I slow music down?</h3>
+        <p>In the compact view, click the button with the metronome. In the full view, click the button with the three dots and choose “Speed, Tempo and Pitch…”. As long as something is changed, the full view also shows a button with the present value, which opens the same panel.</p>
+        <ul>
+          <li><strong>Tempo</strong> goes from 25 to 200&nbsp;% and leaves the pitch as it is.</li>
+          <li><strong>Speed</strong> goes from 25 to 200&nbsp;% as well, but changes tempo and pitch together, like a tape that runs slower or faster.</li>
+          <li><strong>Pitch</strong> goes up or down by up to 12 semitones and leaves the tempo as it is.</li>
+        </ul>
+        <p>This is free too. It stays for all tracks until you click Reset, and does not work with radio stations.</p>
+
+        <h3>Why does very slow music not sound like the original?</h3>
+        <p>If the pitch is to stay, Wavecore has to stretch the sound, and the slower the music is, the more you hear of that. At 25&nbsp;%, drums get soft. This is good for hearing every note of a passage, but it never sounds like the original.</p>
       </section>
 
       <section aria-labelledby="output">

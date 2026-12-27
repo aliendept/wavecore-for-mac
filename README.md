@@ -1,6 +1,6 @@
 # Wavecore for Mac: website
 
-The website of Wavecore for Mac, an audio player by Alien Dept. It is published with GitHub Pages at <https://aliendept.github.io/wavecore-mac/>.
+The website of Wavecore for Mac, an audio player by Alien Dept. It is published with GitHub Pages at <https://aliendept.github.io/wavecore-for-mac/>.
 
 | File | Content |
 |---|---|
@@ -11,10 +11,10 @@ The website of Wavecore for Mac, an audio player by Alien Dept. It is published 
 | `style.css` | The only stylesheet, for light and dark mode |
 | `images/` | The icon of the app in several sizes |
 
-Everything is plain HTML and CSS, without scripts and without a build step. The pages load nothing from other servers. Links between them are relative. Only `404.html` uses links that begin with `/wavecore-mac/`, because it is shown for addresses in any folder.
+Everything is plain HTML and CSS, without scripts and without a build step. The pages load nothing from other servers. Links between them are relative. Only `404.html` uses links that begin with `/wavecore-for-mac/`, because it is shown for addresses in any folder.
 
 When the privacy policy changes, its date at the top has to change as well.
 
-To look at the pages on your own computer, put this folder under the name `wavecore-mac` into another one, start `python3 -m http.server` there and open <http://localhost:8000/wavecore-mac/>.
+To look at the pages on your own computer, put this folder under the name `wavecore-for-mac` into another one, start `python3 -m http.server` there and open <http://localhost:8000/wavecore-for-mac/>.
 
 Questions about the app: <aliendept.studio@gmail.com>

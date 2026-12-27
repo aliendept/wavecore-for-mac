@@ -14,13 +14,12 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
+  <canvas id="silk" aria-hidden="true"></canvas>
   <header>
-    <nav class="bar" aria-label="Main">
-      <a class="home" href="../"><img src="../images/icon-160.png" alt="" width="28" height="28">Wavecore for Mac</a>
-      <ul>
-        <li><a href="./" aria-current="page">Help</a></li>
-        <li><a href="../privacy/">Privacy</a></li>
-      </ul>
+    <nav class="bar glass" aria-label="Main">
+      <a class="mark" href="../index.html">Wavecore</a>
+      <a href="../help/index.html" aria-current="page">Help</a>
+      <a href="../privacy/index.html">Privacy</a>
     </nav>
   </header>
 
@@ -34,7 +33,7 @@
       </section>
     </div>
 
-    <nav class="topics" aria-labelledby="topics">
+    <nav class="topics glass" aria-labelledby="topics">
       <h2 id="topics">Topics</h2>
       <ul>
         <li><a href="#music">Adding music</a></li>
@@ -56,7 +55,7 @@
       </ul>
     </nav>
 
-    <div class="text">
+    <div class="text glass">
       <section aria-labelledby="music">
         <h2 id="music">Adding music</h2>
 
@@ -239,7 +238,7 @@
           <li>Last.fm only takes tracks that are longer than 30 seconds, and a limited number in one day. The rest is sent on the next day.</li>
           <li>Without a connection, plays wait on your Mac and are sent later.</li>
         </ul>
-        <p>ListenBrainz only takes favourites that it finds in its own list. What each service gets is in the <a href="../privacy/#services">privacy policy</a>.</p>
+        <p>ListenBrainz only takes favourites that it finds in its own list. What each service gets is in the <a href="../privacy/index.html#services">privacy policy</a>.</p>
       </section>
 
       <section aria-labelledby="tags">
@@ -351,11 +350,12 @@
     <div class="foot">
       <p>© 2026 Alien Dept.</p>
       <ul>
-        <li><a href="../">Home</a></li>
-        <li><a href="../privacy/">Privacy</a></li>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../privacy/index.html">Privacy</a></li>
         <li><a href="mailto:aliendept.studio@gmail.com">aliendept.studio@gmail.com</a></li>
       </ul>
     </div>
   </footer>
+  <script src="../glass.js"></script>
 </body>
 </html>

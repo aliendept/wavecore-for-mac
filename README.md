@@ -8,10 +8,12 @@ The website of Wavecore for Mac, an audio player by Alien Dept. It is published 
 | `help/index.html` | Help and contact |
 | `privacy/index.html` | Privacy policy |
 | `404.html` | Shown for addresses that do not exist |
-| `style.css` | The only stylesheet, for light and dark mode |
+| `style.css` | The only stylesheet |
+| `glass.js` | Draws the silk and the glass, and turns the home page into a stack of cards |
+| `fonts/` | Italiana and Albert Sans, both under the SIL Open Font License |
 | `images/` | The icon of the app in several sizes |
 
-Everything is plain HTML and CSS, without scripts and without a build step. The pages load nothing from other servers. Links between them are relative. Only `404.html` uses links that begin with `/wavecore-for-mac/`, because it is shown for addresses in any folder.
+Plain HTML and CSS, and one script without libraries that draws the background with WebGL. Without WebGL or scripts, the background is a still gradient. There is no build step, and the pages load nothing from other servers. Links between them are relative. Only `404.html` uses links that begin with `/wavecore-for-mac/`, because it is shown for addresses in any folder.
 
 When the privacy policy changes, its date at the top has to change as well.
 

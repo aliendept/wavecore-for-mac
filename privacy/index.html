@@ -14,25 +14,24 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
+  <canvas id="silk" aria-hidden="true"></canvas>
   <header>
-    <nav class="bar" aria-label="Main">
-      <a class="home" href="../"><img src="../images/icon-160.png" alt="" width="28" height="28">Wavecore for Mac</a>
-      <ul>
-        <li><a href="../help/">Help</a></li>
-        <li><a href="./" aria-current="page">Privacy</a></li>
-      </ul>
+    <nav class="bar glass" aria-label="Main">
+      <a class="mark" href="../index.html">Wavecore</a>
+      <a href="../help/index.html">Help</a>
+      <a href="../privacy/index.html" aria-current="page">Privacy</a>
     </nav>
   </header>
 
   <main id="main" class="page" tabindex="-1">
     <div class="lead">
       <h1>Privacy policy</h1>
-      <p class="quiet">Last changed on <time datetime="2026-12-26">26 December 2026</time></p>
+      <p class="quiet">Last changed on <time datetime="2026-12-27">27 December 2026</time></p>
       <p>This policy is about the app Wavecore for Mac and this website. Both are published by Alien Dept. (“we”).</p>
       <p>Wavecore keeps what it knows about your music on your Mac, and sends nothing to us. It has no account, no advertising, no analytics and no tracking. Something only goes to other services if you use a feature that needs them, for example scrobbling or finding tags. This page says what each of them gets. Apart from that, the app only asks the App Store about <a href="#purchases">purchases</a>.</p>
     </div>
 
-    <nav class="topics" aria-labelledby="topics">
+    <nav class="topics glass" aria-labelledby="topics">
       <h2 id="topics">On this page</h2>
       <ul>
         <li><a href="#mac">What stays on your Mac</a></li>
@@ -54,7 +53,7 @@
       </ul>
     </nav>
 
-    <div class="text">
+    <div class="text glass">
       <section aria-labelledby="mac">
         <h2 id="mac">What stays on your Mac</h2>
         <p>Wavecore stores the following on your Mac. We cannot see any of it, and the app does not copy it to iCloud.</p>
@@ -272,7 +271,7 @@
 
       <section aria-labelledby="website">
         <h2 id="website">This website</h2>
-        <p>These pages have no cookies, no scripts, no analytics, and load nothing from other servers. They are kept at GitHub Pages. GitHub <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs the IP addresses of visitors</a> for security, see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement of GitHub</a>.</p>
+        <p>These pages have no cookies and no analytics, and load nothing from other servers. A script draws the moving background in your browser. It stores nothing and sends nothing. They are kept at GitHub Pages. GitHub <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs the IP addresses of visitors</a> for security, see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement of GitHub</a>.</p>
       </section>
 
       <section aria-labelledby="children">
@@ -292,11 +291,12 @@
     <div class="foot">
       <p>© 2026 Alien Dept.</p>
       <ul>
-        <li><a href="../">Home</a></li>
-        <li><a href="../help/">Help</a></li>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../help/index.html">Help</a></li>
         <li><a href="mailto:aliendept.studio@gmail.com">aliendept.studio@gmail.com</a></li>
       </ul>
     </div>
   </footer>
+  <script src="../glass.js"></script>
 </body>
 </html>

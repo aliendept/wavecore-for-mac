@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Help – Wavecore for Mac</title>
-  <meta name="description" content="Contact and answers for Wavecore for Mac: adding music, formats, sound, effects, tempo, radio, servers, scrobbling, tags, organizing files, widgets and more.">
+  <meta name="description" content="Contact and answers for Wavecore for Mac: adding music, formats, sound, effects, tempo, radio, servers, tags, organizing files, widgets and more.">
   <link rel="canonical" href="https://aliendept.github.io/wavecore-for-mac/help/">
   <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="../images/favicon-192.png">
@@ -44,7 +44,6 @@
         <li><a href="#output">Output</a></li>
         <li><a href="#radio">Radio</a></li>
         <li><a href="#servers">WebDAV servers</a></li>
-        <li><a href="#scrobbling">Last.fm and ListenBrainz</a></li>
         <li><a href="#tags">Tags and lyrics</a></li>
         <li><a href="#files">Organizing and duplicates</a></li>
         <li><a href="#converter">Converter</a></li>
@@ -194,7 +193,7 @@
         <h3>What are the limits?</h3>
         <ul>
           <li>Protected streams and stations that require a username and password aren’t supported.</li>
-          <li>Stations can’t be recorded and aren’t sent to Last.fm or ListenBrainz.</li>
+          <li>Stations can’t be recorded.</li>
           <li>After an interruption, a few seconds may be missing or play twice.</li>
           <li>To import a list of stations, use “Import…” in the Radio window, not “Import Playlist…”.</li>
         </ul>
@@ -225,30 +224,11 @@
         <p>Their apps show the files as folders in the Finder. Open them from there.</p>
       </section>
 
-      <section aria-labelledby="scrobbling">
-        <h2 id="scrobbling">Last.fm and ListenBrainz</h2>
-
-        <h3>How do I send what I listen to?</h3>
-        <p>Sign in at Settings &gt; Online &gt; Scrobbling. For Last.fm, allow access in your browser, then click Finish Signing In. For ListenBrainz, copy the user token from its settings page.</p>
-
-        <h3>Why wasn’t a track sent?</h3>
-        <ul>
-          <li>You have to listen to half of it, or four minutes.</li>
-          <li>It needs a title and an artist in its tags.</li>
-          <li>Last.fm only accepts tracks longer than 30 seconds, and a limited number per day. The rest are sent the next day.</li>
-          <li>Without a connection, plays wait on your Mac and are sent later.</li>
-        </ul>
-        <p>ListenBrainz only accepts favorites in its catalog. The <a href="../privacy/index.html#services">privacy policy</a> lists what each service receives.</p>
-      </section>
-
       <section aria-labelledby="tags">
         <h2 id="tags">Tags and lyrics</h2>
 
         <h3>How do I change tags and cover art?</h3>
-        <p>Select tracks and choose File &gt; Edit Tags… (<kbd>⌘E</kbd>). Nothing is written until you click Save. Editing one file is free. Editing multiple files at once by hand requires Wavecore Pro.</p>
-
-        <h3>How does “Find Tags…” work?</h3>
-        <p>It searches MusicBrainz for the names in the fields and shows the current and new values side by side. Results that Wavecore isn’t sure about are marked, and you have to select them yourself. Apply only fills in the fields. You still have to save. The genre isn’t included. Saving online results is free for any number of files.</p>
+        <p>Select tracks and choose File &gt; Edit Tags… (<kbd>⌘E</kbd>). Nothing is written until you click Save. Editing one file is free. Editing multiple files at once requires Wavecore Pro.</p>
 
         <h3>Why can’t a file be edited?</h3>
         <p>The tag editor shows the reason. Locked files, files on read-only disks, CAF files, and tracks from a CUE sheet can’t be edited.</p>
@@ -327,7 +307,7 @@
         <ul>
           <li>the converter</li>
           <li>organizing files and finding duplicates</li>
-          <li>editing the tags of multiple files at once by hand</li>
+          <li>editing the tags of multiple files at once</li>
           <li>writing loudness (ReplayGain) to files</li>
           <li>smart playlists with your own rules</li>
           <li>exact output and exclusive mode</li>

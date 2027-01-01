@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy – Wavecore for Mac</title>
-  <meta name="description" content="What Wavecore for Mac keeps on your Mac, which services it can contact, what they get and when, and how to delete your data.">
+  <meta name="description" content="What Wavecore for Mac keeps on your Mac, what the radio stations and servers that you add get, and how to delete your data.">
   <link rel="canonical" href="https://aliendept.github.io/wavecore-for-mac/privacy/">
   <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="../images/favicon-192.png">
@@ -26,9 +26,9 @@
   <main id="main" class="page" tabindex="-1">
     <div class="lead">
       <h1>Privacy policy</h1>
-      <p class="quiet">Last changed on <time datetime="2026-12-27">27 December 2026</time></p>
+      <p class="quiet">Last changed on <time datetime="2027-01-01">January 1, 2027</time></p>
       <p>This policy is about the app Wavecore for Mac and this website. Both are published by Alien Dept. (“we”).</p>
-      <p>Wavecore keeps what it knows about your music on your Mac, and sends nothing to us. It has no account, no advertising, no analytics and no tracking. Something only goes to other services if you use a feature that needs them, for example scrobbling or finding tags. This page says what each of them gets. Apart from that, the app only asks the App Store about <a href="#purchases">purchases</a>.</p>
+      <p>Wavecore keeps what it knows about your music on your Mac, and sends nothing to us. It has no account, no advertising, no analytics and no tracking. It only connects to the radio stations and servers that you add yourself. This page says what they get. Apart from that, the app only asks the App Store about <a href="#purchases">purchases</a>.</p>
     </div>
 
     <nav class="topics glass" aria-labelledby="topics">
@@ -36,11 +36,7 @@
       <ul>
         <li><a href="#mac">What stays on your Mac</a></li>
         <li><a href="#music">Import from Apple Music</a></li>
-        <li><a href="#services">What the services get</a></li>
-        <li><a href="#lastfm">Last.fm</a></li>
-        <li><a href="#listenbrainz">ListenBrainz</a></li>
-        <li><a href="#musicbrainz">MusicBrainz</a></li>
-        <li><a href="#covers">Cover Art Archive</a></li>
+        <li><a href="#services">What others get</a></li>
         <li><a href="#radio">Radio stations</a></li>
         <li><a href="#servers">Your WebDAV servers</a></li>
         <li><a href="#macos">macOS, Siri and plug-ins</a></li>
@@ -61,9 +57,9 @@
           <li><strong>Library and playlists:</strong> the folders and files that you have opened, where they are, their tags, covers and measured loudness, your playlists, bookmarks and radio stations.</li>
           <li><strong>What you do with your music:</strong> ratings, favorites, the last track and its position, and the listening history: which track you played, when, and for how long. Your statistics and Year in Review are based on it. You can turn the history off in Settings &gt; Library &gt; Folders and Statistics.</li>
           <li><strong>Settings:</strong> all options, equalizer presets, headphone profiles, and what you have set in plug-ins.</li>
-          <li><strong>Lists for certain features:</strong> which files were moved, so that you can undo it, which playlists were imported from Apple Music, and plays that are still to be sent to Last.fm or ListenBrainz.</li>
+          <li><strong>Lists for certain features:</strong> which files were moved, so that you can undo it, and which playlists were imported from Apple Music.</li>
           <li><strong>Copies from your servers:</strong> tracks that were loaded from your own WebDAV servers, and the names, addresses and usernames of these servers.</li>
-          <li><strong>Secrets:</strong> the passwords of your servers, the key for Last.fm and the token for ListenBrainz. They are only in the keychain of your Mac.</li>
+          <li><strong>Secrets:</strong> the passwords of your servers. They are only in the keychain of your Mac.</li>
         </ul>
         <p>Wavecore can only read the files and folders that you open, add or allow. It changes, moves or removes files only when you ask for it, for example by saving tags or organizing files. Backups that you make of your Mac, for example with Time Machine, can contain these data as well.</p>
         <p>Lyrics come from your own files. The headphone profiles are part of the app. For both, nothing is loaded from the internet.</p>
@@ -77,106 +73,10 @@
       </section>
 
       <section aria-labelledby="services">
-        <h2 id="services">What the services get</h2>
-        <p>These are all the services that Wavecore itself can contact, apart from the App Store. Links to web pages open in your browser.</p>
-        <p>As with every connection on the internet, the other side sees your IP address, and when the connection is made. Wavecore also states its name and version. Last.fm, ListenBrainz, MusicBrainz and the Cover Art Archive get an address for contacting us with it, which is the same for all users. macOS adds the languages that you prefer, except for radio stations. Wavecore stores and sends no cookies.</p>
-        <p>Each service handles what it gets by its own privacy policy, which we cannot influence.</p>
-
-        <h3 id="lastfm">Last.fm</h3>
-        <dl class="facts">
-          <div>
-            <dt>Switched on</dt>
-            <dd>By you: nothing is sent about your music before you sign in under Settings &gt; Online &gt; Scrobbling. You do that on the page of Last.fm in your browser. Wavecore never gets your password, only your username and a key.</dd>
-          </div>
-          <div>
-            <dt>What is sent</dt>
-            <dd>Your key with every request. For each play: title, artist, album, artist of the album, track number, length, and the time when it began. If “Show what’s playing” is on, which it is at first, the same without the time. If you switch on “Send favorites”: artist and title of each track you add to or remove from your favorites.</dd>
-          </div>
-          <div>
-            <dt>When</dt>
-            <dd>After you have heard half of a track, or four minutes. What is playing is sent a few seconds after a track begins. What could not be sent waits on your Mac and is sent later, also after the next launch.</dd>
-          </div>
-          <div>
-            <dt>What is read</dt>
-            <dd>If a connection was lost while plays were being sent, Wavecore asks for your plays at that time, so that none is sent twice.</dd>
-          </div>
-          <div>
-            <dt>Who sees it</dt>
-            <dd>The plays are stored in your account. Others can see them if your profile is public.</dd>
-          </div>
-          <div>
-            <dt>Their policy</dt>
-            <dd><a href="https://www.last.fm/legal/privacy">Privacy policy of Last.fm</a></dd>
-          </div>
-        </dl>
-
-        <h3 id="listenbrainz">ListenBrainz</h3>
-        <dl class="facts">
-          <div>
-            <dt>Switched on</dt>
-            <dd>By you: nothing is sent before you enter the token of your account under Settings &gt; Online &gt; Scrobbling.</dd>
-          </div>
-          <div>
-            <dt>What is sent</dt>
-            <dd>Your token with every request. For each play, and for what is playing at the moment, the same as for Last.fm. If you switch on “Send favorites”: artist, title and album of the track, to find its number at ListenBrainz, and then this number.</dd>
-          </div>
-          <div>
-            <dt>When</dt>
-            <dd>The same as for Last.fm.</dd>
-          </div>
-          <div>
-            <dt>What is read</dt>
-            <dd>Your username when you sign in, and up to 100 of your plays after a lost connection, so that none is sent twice.</dd>
-          </div>
-          <div>
-            <dt>Who sees it</dt>
-            <dd>Everybody. ListenBrainz is meant as a <a href="https://listenbrainz.org/about/">public store of what people listen to</a>, and also offers these data for download.</dd>
-          </div>
-          <div>
-            <dt>Their policy</dt>
-            <dd><a href="https://metabrainz.org/privacy">Privacy policy of the MetaBrainz Foundation</a>, which runs ListenBrainz</dd>
-          </div>
-        </dl>
-
-        <h3 id="musicbrainz">MusicBrainz</h3>
-        <dl class="facts">
-          <div>
-            <dt>Switched on</dt>
-            <dd>There is no switch. It is only used by “Find Tags…” in the tag editor, and nothing is sent before you click Search.</dd>
-          </div>
-          <div>
-            <dt>What is sent</dt>
-            <dd>The artist, album and title that are in the search fields, and the numbers of the albums whose details are shown. Wavecore fills in the fields from the tags of your files. If a file has no title in its tags, its file name is used instead. You see the fields and can change them before you search.</dd>
-          </div>
-          <div>
-            <dt>When</dt>
-            <dd>When you search, for the first result right after that, and for every other result that you select.</dd>
-          </div>
-          <div>
-            <dt>Their policy</dt>
-            <dd><a href="https://metabrainz.org/privacy">Privacy policy of the MetaBrainz Foundation</a>, which runs MusicBrainz</dd>
-          </div>
-        </dl>
-
-        <h3 id="covers">Cover Art Archive and Internet Archive</h3>
-        <dl class="facts">
-          <div>
-            <dt>Switched on</dt>
-            <dd>There is no switch. It belongs to “Find Tags…”, and nothing is sent before you click Search.</dd>
-          </div>
-          <div>
-            <dt>What is sent</dt>
-            <dd>The number of the album whose cover is shown. The Cover Art Archive leads to servers of the Internet Archive, where the pictures are.</dd>
-          </div>
-          <div>
-            <dt>When</dt>
-            <dd>By itself for the first result of a search, and for every other result that you select.</dd>
-          </div>
-          <div>
-            <dt>Their policy</dt>
-            <dd><a href="https://metabrainz.org/privacy">Privacy policy of the MetaBrainz Foundation</a> and <a href="https://archive.org/about/terms">terms and privacy policy of the Internet Archive</a></dd>
-          </div>
-        </dl>
+        <h2 id="services">What others get</h2>
+        <p>Apart from the App Store, Wavecore itself only contacts the radio stations and WebDAV servers that you add. Links to web pages open in your browser.</p>
+        <p>As with every connection on the internet, the other side sees your IP address, and when the connection is made. Wavecore also states its name and version. macOS adds the languages that you prefer, except for radio stations. Wavecore stores and sends no cookies.</p>
+        <p>Each station and each server handles what it gets by its own privacy policy, which we cannot influence.</p>
 
         <h3 id="radio">Radio stations</h3>
         <dl class="facts">
@@ -242,19 +142,16 @@
       <section aria-labelledby="delete">
         <h2 id="delete">Deleting your data</h2>
 
-        <h3>Signing out</h3>
-        <p>Settings &gt; Online &gt; Scrobbling &gt; Sign Out… removes your username, the key from the keychain and all plays that still wait. What Last.fm or ListenBrainz have already got stays there until you delete it in your account. You can also take away the access of Wavecore in your account there.</p>
-
         <h3>Removing a server</h3>
         <p>Under Settings &gt; Online &gt; Servers, the button Remove deletes the address, the password and everything that was loaded from the server. This also works without Wavecore Pro. Your files on the server stay, and so do the entries in your playlists until you remove them there.</p>
 
         <h3>Clearing the listening history</h3>
-        <p>Settings &gt; Library &gt; Folders and Statistics &gt; Delete listening statistics removes the play counts, dates, and listening times of all tracks. Ratings and favorites are kept. To record nothing more, switch off “Record listening statistics” on the same page. Scrobbling does not depend on this switch and has to be switched off on its own page.</p>
+        <p>Settings &gt; Library &gt; Folders and Statistics &gt; Delete listening statistics removes the play counts, dates, and listening times of all tracks. Ratings and favorites are kept. To record nothing more, switch off “Record listening statistics” on the same page.</p>
 
         <h3>Removing everything</h3>
         <p>If you only move the app to the Trash, macOS keeps its data. To remove all of it:</p>
         <ol>
-          <li>Sign out of Last.fm and ListenBrainz and remove your servers, as described above. This empties the keychain.</li>
+          <li>Remove your servers, as described above. This empties the keychain.</li>
           <li>Quit Wavecore and move the app to the Trash.</li>
           <li>In the Finder, choose Go &gt; Go to Folder…, enter <code>~/Library/Containers</code> and move the folders of Wavecore to the Trash. Their full names are <code>com.Lubenets.Wavecore.Mac</code> and <code>com.Lubenets.Wavecore.Mac.Widgets</code>, but the Finder can show them as “Wavecore”.</li>
           <li>Do the same in <code>~/Library/Group Containers</code> with the folder whose name ends in <code>com.Lubenets.Wavecore.Mac</code>. It contains what the widgets show.</li>
@@ -276,7 +173,7 @@
 
       <section aria-labelledby="children">
         <h2 id="children">Children</h2>
-        <p>The app collects no data for us, neither from adults nor from children. It does not ask for an age. Last.fm and ListenBrainz have their own rules about the age for an account, so parents should decide about signing in there.</p>
+        <p>The app collects no data for us, neither from adults nor from children. It does not ask for an age.</p>
       </section>
 
       <section aria-labelledby="changes">

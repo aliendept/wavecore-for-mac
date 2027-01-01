@@ -11,7 +11,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/wavecore-for-mac/images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/wavecore-for-mac/images/favicon-192.png">
   <link rel="apple-touch-icon" href="/wavecore-for-mac/images/apple-touch-icon.png">
-  <link rel="stylesheet" href="/wavecore-for-mac/style.css?v=2">
+  <link rel="stylesheet" href="/wavecore-for-mac/style.css?v=4">
+  <link rel="expect" href="#end" blocking="render">
+  <script type="speculationrules">{"prefetch":[{"source":"document","where":{"selector_matches":"header a"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -19,10 +21,11 @@
   <canvas id="silk" aria-hidden="true"></canvas>
   <header>
     <nav class="bar glass" aria-label="Main">
-      <a class="mark" href="/wavecore-for-mac/">Wavecore</a>
-      <a href="/wavecore-for-mac/help/">Help</a>
-      <a href="/wavecore-for-mac/privacy/">Privacy</a>
+      <a class="mark" href="/wavecore-for-mac/"><span>Wavecore</span></a>
+      <a href="/wavecore-for-mac/privacy/"><span>Privacy</span></a>
+      <a href="/wavecore-for-mac/help/"><span>Help</span></a>
     </nav>
+    <a class="other glass" href="/Wavecore-Support/" aria-label="Wavecore for iPhone and iPad"><span class="long">Wavecore for </span>iPhone</a>
   </header>
 
   <main id="main" class="missing" tabindex="-1">
@@ -33,7 +36,7 @@
 
   <footer>
     <div class="foot">
-      <p>© 2026 Alien Dept.</p>
+      <p>© 2027 Alien Dept.</p>
       <ul>
         <li><a href="/wavecore-for-mac/help/">Help</a></li>
         <li><a href="/wavecore-for-mac/privacy/">Privacy</a></li>
@@ -41,6 +44,7 @@
       </ul>
     </div>
   </footer>
-  <script src="/wavecore-for-mac/glass.js?v=2"></script>
+  <script src="/wavecore-for-mac/glass.js?v=4"></script>
+  <span id="end"></span>
 </body>
 </html>

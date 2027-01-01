@@ -9,7 +9,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="expect" href="#end" blocking="render">
+  <script type="speculationrules">{"prefetch":[{"source":"document","where":{"selector_matches":"header a"},"eagerness":"moderate"}]}</script>
 </head>
 <body class="home">
   <a class="skip" href="#main">Skip to content</a>
@@ -19,10 +21,11 @@
 
   <header>
     <nav class="bar glass" aria-label="Main">
-      <a class="mark" href="index.html" aria-current="page">Wavecore</a>
-      <a href="help/index.html">Help</a>
-      <a href="privacy/index.html">Privacy</a>
+      <a class="mark" href="index.html" aria-current="page"><span>Wavecore</span></a>
+      <a href="privacy/index.html"><span>Privacy</span></a>
+      <a href="help/index.html"><span>Help</span></a>
     </nav>
+    <a class="other glass" href="/Wavecore-Support/" aria-label="Wavecore for iPhone and iPad"><span class="long">Wavecore for </span>iPhone</a>
   </header>
 
   <main id="main" tabindex="-1">
@@ -108,10 +111,11 @@
         <h2 id="keep">What you hear stays with you</h2>
         <p>No account, no advertising, no tracking. Your library and your listening history stay on your Mac. The <a href="privacy/index.html">privacy policy</a> names every service that Wavecore can contact, and when.</p>
         <p>Most of Wavecore is free. The rest is Wavecore Pro: one purchase in the app, without a subscription. The <a href="help/index.html#pro">help page</a> lists what belongs to it.</p>
+        <p>Also for your pocket: <a href="/Wavecore-Support/">Wavecore for iPhone and iPad</a></p>
       </div>
       <footer>
         <div class="foot">
-          <p>© 2026 Alien Dept.</p>
+          <p>© 2027 Alien Dept.</p>
           <ul>
             <li><a href="help/index.html">Help</a></li>
             <li><a href="privacy/index.html">Privacy</a></li>
@@ -122,6 +126,7 @@
     </section>
   </main>
   <nav class="dots" aria-label="Slides"></nav>
-  <script src="glass.js?v=2"></script>
+  <script src="glass.js?v=4"></script>
+  <span id="end"></span>
 </body>
 </html>

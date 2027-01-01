@@ -1,7 +1,7 @@
 /* Wavecore for Mac. Frosted glass over silk. The silk and the thick glass are drawn by glass.js. */
 
-@font-face { font-family: "Italiana"; src: url("fonts/italiana.woff2") format("woff2"); font-display: swap; }
-@font-face { font-family: "Albert Sans"; src: url("fonts/albert-sans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+/* It has one weight. What has to stand out gets a fine line around its letters, see --firm. */
+@font-face { font-family: "Dimica"; src: url("fonts/dimica.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 
 /* Registered, so that it can move and reach the lines inside the icons. */
 @property --draw { syntax: "<number>"; inherits: true; initial-value: 0; }
@@ -9,7 +9,8 @@
 :root {
   color-scheme: light;
   --ink: #22313a;
-  --soft: #44545d;
+  --soft: #3a4a53;
+  --firm: .026em;
   --night-ink: #edf2f4;
   --edge: clamp(1.1rem, 5vw, 5.5rem);
   --ease: cubic-bezier(.22, .8, .24, 1);
@@ -20,7 +21,8 @@ html { background: #ccd5d8; -webkit-text-size-adjust: 100%; text-size-adjust: 10
 body {
   margin: 0;
   color: var(--ink);
-  font: 400 1.125rem/1.6 "Albert Sans", system-ui, sans-serif;
+  font: 400 1.125rem/1.6 "Dimica", system-ui, sans-serif;
+  letter-spacing: .005em;
   overflow-x: clip;
 }
 /* What is seen without WebGL */
@@ -28,9 +30,10 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -2; background: 
 #silk { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; opacity: 0; transition: opacity 1.2s; }
 .gl #silk { opacity: 1; }
 
-h1, h2 { margin: 0; font-family: "Italiana", "Didot", serif; font-weight: 400; text-wrap: balance; }
-h2 { font-size: clamp(2.5rem, 4.2vw, 4.1rem); line-height: 1.06; }
-h3 { margin: 0; font-size: 1.1875rem; font-weight: 600; line-height: 1.35; }
+h1, h2 { margin: 0; font-weight: 400; letter-spacing: -.02em; text-wrap: balance; }
+h2 { font-size: clamp(2.1rem, 3.5vw, 3.4rem); line-height: 1.1; }
+h3 { margin: 0; font-size: 1.25rem; line-height: 1.35; }
+h3, strong, dt { font-weight: 400; -webkit-text-stroke: var(--firm) currentColor; }
 p, ul, ol { margin: 0; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .24em; transition: text-underline-offset .3s var(--ease); }
 a:hover { text-underline-offset: .38em; }
@@ -68,7 +71,7 @@ header { position: fixed; top: 1.1rem; left: 0; right: 0; z-index: 5; display: f
 .bar { display: flex; align-items: center; gap: .15rem; padding: .35rem; border-radius: 99px; pointer-events: auto; }
 .bar a { padding: .5rem 1.05rem; border-radius: 99px; text-decoration: none; font-size: 1rem; line-height: 1.4; transition: background .3s; }
 .bar a:hover { background: rgb(255 255 255 / .5); }
-.bar .mark { font: 400 1.375rem/1 "Italiana", serif; padding: .55rem 1.1rem .45rem; }
+.bar .mark { font-size: 1.1875rem; line-height: 1.1; }
 .bar a[aria-current]:not(.mark) { background: rgb(255 255 255 / .6); }
 
 header { transition: color .5s; }
@@ -81,7 +84,7 @@ header { transition: color .5s; }
 .scene { position: relative; display: grid; align-items: center; min-height: 100vh; min-height: 100svh; padding: 5.6rem clamp(1.4rem, 6.5vw, 7.5rem) 3rem; gap: 2rem clamp(2rem, 6vw, 7rem); }
 .left { grid-template-columns: minmax(0, 36rem) minmax(0, 1fr); }
 .right { grid-template-columns: minmax(0, 1fr) minmax(0, 36rem); }
-.scene h2 { font-size: clamp(2.5rem, min(4.9vw, 8.6vh), 5rem); line-height: 1.02; }
+.scene h2 { font-size: clamp(2.1rem, min(4.1vw, 7.2vh), 4.2rem); line-height: 1.08; }
 .stage { position: relative; height: min(60vh, 36rem); }
 
 .deck, .deck body { height: 100%; overflow: hidden; overscroll-behavior: none; }
@@ -119,11 +122,15 @@ header { transition: color .5s; }
 
 .hero { padding-bottom: 1.6rem; align-content: center; justify-items: center; text-align: center; gap: 0; }
 .hero .stage { width: min(100%, 66rem); height: min(31vh, 21rem); margin-bottom: 2rem; }
-.hero h1 { font-size: clamp(4.4rem, min(16vw, 27vh), 15rem); line-height: .86; letter-spacing: -.01em; }
-.hero h1 small { display: block; margin-top: .5em; font-size: clamp(1.5rem, 2.6vw, 2.4rem); line-height: 1; letter-spacing: .02em; }
+.hero h1 { font-size: clamp(3.6rem, min(13.4vw, 23vh), 12.6rem); line-height: .95; letter-spacing: -.035em; }
+.hero h1 small { display: block; margin-top: .45em; font-size: clamp(1.35rem, 2.2vw, 2rem); line-height: 1; letter-spacing: 0; }
 .hero h1 span { display: inline-block; }
+/* Each letter stands alone, so the font does not move the pairs closer together by itself. */
+.hero h1 span:nth-child(2) { margin-left: -.05em; }
+.hero h1 span:nth-child(3) { margin-left: -.025em; }
+.hero h1 span:nth-child(4) { margin-left: -.05em; }
 .intro { text-wrap: balance; margin-top: 1.3rem; font-size: clamp(1.25rem, 1.7vw, 1.6rem); line-height: 1.4; }
-.fine { margin-top: .4rem; color: var(--soft); font-size: 1.0625rem; }
+.fine { text-wrap: balance; margin-top: .4rem; color: var(--soft); font-size: 1.0625rem; }
 .down { width: 3.1rem; height: 3.1rem; margin-top: 1.4rem; padding: .8rem; border-radius: 50%; }
 .down svg { display: block; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
 html:not(.deck) .down { display: none; }
@@ -145,7 +152,7 @@ html:not(.deck) .down { display: none; }
 
 
 .presets { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1.5rem; }
-button { padding: .55rem 1.05rem; border: 0; border-radius: 99px; background: rgb(255 255 255 / .42); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .75); color: inherit; font: 500 1rem/1.4 "Albert Sans", sans-serif; cursor: pointer; transition: background .3s, color .3s; }
+button { padding: .55rem 1.05rem; border: 0; border-radius: 99px; background: rgb(255 255 255 / .42); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .75); color: inherit; font: 400 1rem/1.4 "Dimica", system-ui, sans-serif; cursor: pointer; transition: background .3s, color .3s; }
 button:hover { background: rgb(255 255 255 / .8); }
 button[aria-pressed="true"] { background: var(--ink); box-shadow: none; color: #fff; }
 #equalizer { touch-action: none; cursor: crosshair; user-select: none; -webkit-user-select: none; }
@@ -187,21 +194,21 @@ footer { padding: 2rem var(--edge) 2.2rem; }
 /* Help and privacy */
 .page { display: grid; gap: 2rem; padding: 8.5rem var(--edge) 4rem; max-width: 82rem; margin: 0 auto; }
 .lead { max-width: 46rem; }
-.lead h1 { font-size: clamp(3.8rem, 9vw, 8rem); line-height: .95; }
+.lead h1 { font-size: clamp(3.1rem, 7vw, 6.2rem); line-height: 1; letter-spacing: -.03em; }
 .lead .quiet { margin-top: 1rem; color: var(--soft); }
 .lead p + p { margin-top: 1rem; }
 .lead h1 + p { margin-top: 1.2rem; }
 .contact { margin-top: 1.8rem; }
-.contact h2 { font-size: 2rem; }
+.contact h2 { font-size: 1.7rem; }
 .topics { padding: 1.6rem 1.7rem; }
-.topics h2 { font-size: 1.75rem; }
+.topics h2 { font-size: 1.45rem; }
 .topics ul { padding: 0; list-style: none; margin-top: .7rem; columns: 2 12rem; }
 .topics a { display: block; padding: .34rem 0; line-height: 1.35; text-decoration: none; font-size: 1rem; }
 .topics a:hover { text-decoration: underline; }
 .text { min-width: 0; padding: clamp(1.4rem, 4vw, 3.6rem); overflow-wrap: break-word; background: rgb(250 251 251 / .74); }
 .text > section + section { margin-top: 3.2rem; padding-top: 3rem; border-top: 1px solid rgb(34 49 58 / .16); }
 .text section { scroll-margin-top: 5rem; }
-.text h2 { font-size: clamp(2.1rem, 3.4vw, 3rem); }
+.text h2 { font-size: clamp(1.8rem, 2.8vw, 2.5rem); }
 .text h3 { margin-top: 2rem; scroll-margin-top: 6rem; }
 .text h3 + * { margin-top: .4rem; }
 .text p, .text ul, .text ol { margin-top: .9rem; max-width: 42rem; }
@@ -211,10 +218,9 @@ kbd { padding: .1em .42em; border-radius: 6px; background: rgb(34 49 58 / .09); 
 code { font: .92em ui-monospace, Menlo, monospace; }
 .facts { margin: 1rem 0 0; max-width: 46rem; }
 .facts div { padding: .75rem 0; border-top: 1px solid rgb(34 49 58 / .14); }
-.facts dt { font-weight: 600; }
 .facts dd { margin: 0; }
 .missing { max-width: 48rem; min-height: 78svh; margin: 0 auto; padding: 24vh var(--edge) 4rem; text-align: center; }
-.missing h1 { font-size: clamp(3.4rem, 8vw, 6.5rem); line-height: 1; }
+.missing h1 { font-size: clamp(2.8rem, 6.6vw, 5.4rem); line-height: 1.05; }
 .missing p { margin-top: 1.2rem; }
 
 @media (min-width: 34rem) { .facts div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; } }
@@ -238,7 +244,7 @@ code { font: .92em ui-monospace, Menlo, monospace; }
   .dots button[aria-current]::before { height: 1rem; }
 }
 @media (max-width: 34rem), (max-width: 58rem) and (max-height: 60rem) {
-  .scene h2 { font-size: 2.25rem; }
+  .scene h2 { font-size: 1.9rem; }
   .icon { width: 2.2rem; height: 2.2rem; }
   .items { margin-top: 1.1rem; gap: .85rem; }
   .items li, .small li { grid-template-columns: 2.2rem 1fr; gap: .9rem; }
@@ -257,7 +263,7 @@ code { font: .92em ui-monospace, Menlo, monospace; }
 @media (max-height: 48rem) and (min-width: 58.01rem) {
   .scene { padding-block: 4.8rem 1.4rem; }
   .left, .right { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .scene h2 { font-size: clamp(2.2rem, 7vh, 3.6rem); }
+  .scene h2 { font-size: clamp(1.9rem, 5.9vh, 3rem); }
   .items p, .formats, .end p { font-size: 1.0625rem; line-height: 1.45; }
   .items { margin-top: 1.3rem; gap: 1rem; }
   .icon { width: 2.8rem; height: 2.8rem; }
@@ -265,9 +271,48 @@ code { font: .92em ui-monospace, Menlo, monospace; }
   .presets { margin-top: 1rem; }
   .formats { margin-top: 1.1rem; padding-top: 1rem; }
   .hero .stage { height: 27vh; margin-bottom: 1.4rem; }
-  .hero h1 { font-size: min(15vw, 24vh); }
+  .hero h1 { font-size: min(12.6vw, 20.5vh); }
   .intro { margin-top: .9rem; }
   .fine { margin-top: .2rem; }
   .down { margin-top: .8rem; width: 2.8rem; height: 2.8rem; padding: .7rem; }
   .end .icon { width: 3.2rem; height: 3.2rem; margin-bottom: .6rem; }
 }
+
+/* The button to the other website stands beside the bar. */
+header { gap: .55rem; }
+.other { display: flex; align-items: center; align-self: stretch; padding: 0 1.25rem; border-radius: 99px; pointer-events: auto; text-decoration: none; font-size: 1rem; line-height: 1.4; white-space: pre; transition: background .3s; }
+.other:hover { background-color: rgb(255 255 255 / .4); }
+.dark .other { background: linear-gradient(140deg, rgb(90 112 126 / .5), rgb(40 56 68 / .5)); }
+
+/* From one page to another, and from one website to the other: the old page melts into the new one, and the light piece in the
+   bar moves to the new name. Browsers that cannot do it just open the page. */
+@view-transition { navigation: auto; }
+::view-transition-group(*) { animation-duration: .6s; animation-timing-function: cubic-bezier(.5, 0, .15, 1); }
+/* The new page is there at once, below the old one, which fades; its text comes when the old text is gone. */
+::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-old(root) { z-index: 1; mix-blend-mode: normal; animation: leave .4s ease-out both; }
+@keyframes leave { to { opacity: 0; } }
+.bar a { position: relative; }
+.bar a[aria-current]:not(.mark) { background: none; }
+.bar a[aria-current]::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 99px; background: rgb(255 255 255 / .62); view-transition-name: tab; }
+.dark .bar a[aria-current]::after { background: rgb(255 255 255 / .2); }
+.bar a span { display: inline-block; }
+.bar a:nth-child(1) span { view-transition-name: name-home; }
+.bar a:nth-child(2) span { view-transition-name: name-privacy; }
+.bar a:nth-child(3) span { view-transition-name: name-help; }
+@media (prefers-reduced-motion: no-preference) {
+  .page > *, .missing > * { animation: rise .9s var(--ease) .2s backwards; }
+  .page > :nth-child(2) { animation-delay: .27s; }
+  .page > :nth-child(3) { animation-delay: .33s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(1.6rem); } }
+}
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+@media (max-width: 40rem) {
+  header { gap: .4rem; }
+  .bar { gap: 0; padding: .3rem; }
+  .bar a { padding: .45rem .78rem; }
+  .bar .mark { font-size: 1.0625rem; line-height: 1.3; }
+  .other { padding: 0 .95rem; }
+  .other .long { display: none; }
+}
+@media (max-width: 21.5rem) { .bar a { padding: .45rem .5rem; font-size: .9375rem; } .other { padding: 0 .7rem; font-size: .9375rem; } }

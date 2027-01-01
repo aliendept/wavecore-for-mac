@@ -113,6 +113,8 @@
   // MARK: Cards
 
   let current = 0, changed = -10, clock = 0, isPlaced = false;
+  // The silk goes on where the page before has left it.
+  const drift = calm.matches ? 0 : Date.now() / 1000 % 3600;
   const pieces = new Float32Array(COUNT * 4), start = new Float32Array(COUNT * 4), upload = new Float32Array(COUNT * 4);
   const look = { mood: +(cards[0]?.dataset.mood ?? 0), corner: 0, night: 0 }, lookBefore = { ...look };
   const dots = document.querySelector(".dots");
@@ -420,7 +422,7 @@
         gl.viewport(0, 0, w, h);
         gl.uniform2f(place("size"), width, height);
         gl.uniform1f(place("scale"), h / height);
-        gl.uniform1f(place("time"), clock + 40);
+        gl.uniform1f(place("time"), clock + drift + 40);
         gl.uniform1f(place("mood"), look.mood);
         if (alpha) { gl.uniform1f(place("corner"), look.corner); gl.uniform1f(place("night"), look.night); gl.uniform4fv(place("box"), upload); }
         gl.drawArrays(gl.TRIANGLES, 0, 3);
@@ -498,5 +500,8 @@
   addEventListener("resize", measure);
   addEventListener("load", measure);
   document.fonts?.ready.then(measure);
+  // There from the first moment, so that nothing flashes on the way from another page.
+  back?.paint(root.clientWidth, innerHeight, .5);
+  root.classList.toggle("gl", !!back?.isReady);
   requestAnimationFrame((now) => { last = now; requestAnimationFrame(frame); });
 })();
